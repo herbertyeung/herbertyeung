@@ -19,6 +19,12 @@ From low-level hardware and game engines to music software and AI, curiosity usu
 
 ### 🎮 Take a break. Play something.
 
+### 🎹 Play Piano
+
+[![HtPiano](https://raw.githubusercontent.com/herbertyeung/HtPiano/main/docs/htpiano-web.png)](https://htpiano.cc.cd/)
+
+### 🎮 Play Beat Rush
+
 [![Play Beat Rush](https://raw.githubusercontent.com/herbertyeung/DualSense-C-SDK/main/docs/images/beat-rush.png)](https://herbertyeung.github.io/DualSense-C-SDK/beat-rush/)
 
 **[🎮 Play Beat Rush](https://herbertyeung.github.io/DualSense-C-SDK/beat-rush/)　·　[🎹 Play Piano](https://htpiano.cc.cd/)**
